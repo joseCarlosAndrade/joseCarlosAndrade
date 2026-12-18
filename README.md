@@ -14,7 +14,7 @@
 <!--- - 🌱 I’m currently learning **Typescript with Express and Nodejs for backend, Docker for deploying and DevOps pipeline, PostgresSQL, Golang for backend and microsservices implementation** -->
 - 👨‍💻 Some of my projects are available at [My Online Portfolio](https://josecarlosandrade.github.io/portfolio/) 
 
-- 📫 How to reach me: **josecarlos.101@usp.br**
+- 📫 How to reach me: **jc.andrade.nascimento2003@gmail.com**
   
 
 
